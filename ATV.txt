@@ -1,0 +1,47 @@
+====================================================
+RELATÓRIO OFICIAL: DESAFIO TEMA 10 — AULA ÚNICA (3h30)
+Data: 14/12/2026, 13:54:52
+Acertos: 18 | Erros: 2 | Em branco: 0
+Aproveitamento: 90% • Pontuação: 2760 pts
+----------------------------------------------------
+Q01: [ACERTO] — 1. Múltipla Escolha
+      Resposta dada: Permitir alcance global, interação instantânea e mensuração precisa dos resultados.
+Q02: [ACERTO] — 2. V/F
+      Resposta dada: Verdadeiro
+Q03: [ACERTO] — 3. Múltiplas Respostas
+      Resposta dada: SEO (otimização de mecanismos de busca) | Marketing de conteúdo | Email marketing e mídias sociais | Marketing de influência e publicidade online
+Q04: [ACERTO] — 4. Resposta Digitada
+      Resposta dada: SEO
+Q05: [ACERTO] — 5. Múltipla Escolha
+      Resposta dada: Taxa de cliques, taxa de conversão, engajamento social e tráfego do site.
+Q06: [ACERTO] — 6. Associação
+      Resposta dada: Todos os 4 pares corretos
+Q07: [ACERTO] — 7. Múltipla Escolha
+      Resposta dada: Blogs, vídeos, infográficos e eBooks.
+Q08: [ACERTO] — 8. Classificação
+      Resposta dada: "Artigo de blog" → Texto/Imagem ✓ | "Infográfico" → Texto/Imagem ✓ | "Podcast" → Áudio/Vídeo ✓ | "Vídeo explicativo" → Áudio/Vídeo ✓
+Q09: [ERRO] — 9. Múltiplas Respostas
+      Resposta dada: Storytelling e roteirização | Produção de vídeos e áudio (podcasts) | Acessibilidade e design inclusivo
+Q10: [ACERTO] — 10. Múltipla Escolha
+      Resposta dada: Discute a importância de tornar o conteúdo acessível a todos, incluindo técnicas de design inclusivo para pessoas com deficiências.
+Q11: [ACERTO] — 11. Persona
+      Resposta dada: B — Estudante do 3º ano, 17 anos
+Q12: [ACERTO] — 12. Múltiplas Respostas
+      Resposta dada: Criação de lojas virtuais | Estratégias de marketing digital | Gerenciamento de estoque | Processamento de transações eletrônicas
+Q13: [ACERTO] — 13. V/F
+      Resposta dada: Falso
+Q14: [ACERTO] — 14. Completar Lacuna
+      Resposta dada: privacidade
+Q15: [ERRO] — 15. Ordenação
+      Resposta dada: 1. Segmentação e personalização → 2. Estratégias multicanais → 3. Marketing de conteúdo → 4. Engajamento e interatividade → 5. Mensuração precisa
+Q16: [ACERTO] — 16. Múltipla Escolha
+      Resposta dada: Práticas éticas e ambientalmente conscientes: minimizar impacto ambiental, promover equidade social e contribuir para o bem-estar da comunidade.
+Q17: [ACERTO] — 17. Hotspot
+      Resposta dada: Saúde e Bem-Estar
+Q18: [ACERTO] — 18. Caça ao Erro
+      Resposta dada: Linha 3: "Conteúdo multimídia é apenas sobre entretenimento; nunca ser..."
+Q19: [ACERTO] — 19. Resposta Numérica
+      Resposta dada: 4
+Q20: [ACERTO] — 20. Múltipla Escolha
+      Resposta dada: Aumentar visibilidade, construir relacionamentos com clientes e impulsionar o crescimento dos negócios.
+====================================================
